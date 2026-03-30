@@ -1,0 +1,8 @@
+# Core
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# PyTorch - installed automatically by ultralytics if missing
+# For CUDA (Windows/Linux): pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# For CPU/MPS (macOS):      pip install torch torchvision

@@ -1,0 +1,45 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Training artifacts (large files - keep only best.pt)
+runs/
+datasets/
+downloads/
+*.zip
+
+# Backup files
+*_backup.py
+
+# Model weights (except the one we ship)
+yolov8*.pt
+yolo26*.pt
+best_*.pt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Output videos (generated at runtime)
+output_*.mp4
+*_adas_output.mp4
+
+# Misc
+.qodo/

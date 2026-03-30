@@ -1,0 +1,7 @@
+# Pedestrian + Vehicle detection dataset
+path: c:/Users/USER/Desktop/New folder/datasets/ped_vehicle
+train: images/train
+val: images/val
+
+nc: 2
+names: ['pedestrian', 'vehicle']
